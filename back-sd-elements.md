@@ -1,0 +1,54 @@
+### Requirements
+- [ ] T21: Ensure all data in transit is encrypted using a secure TLS channel (8)
+  - Does this need to be handled within our server or is it already handled in provided DB?
+- [ ] T60: Use correct and approved cryptographic algorithms, parameters, and key lengths (8)
+- [ ] T49: Disable and remove debug capabilities and code/data, and prepare application for release (7)
+- [ ] T54: Validate file contents (6)
+- [ ] T62: Protect passwords in property and configuration files (6)
+- [x] T65: Restrict accepted HTTP verbs (6)
+- [x] T1148: Validate JSON files (6)
+- [x] T53: Prevent the upload of malicious files and malware (5)
+- [ ] T325: Use JavaScript Strict Mode (5)
+
+### Development
+- [x] T335: Sanitize user input before passing to NoSQL operators (9)
+- [ ] T19: Restrict Application's Access to Database (8)
+  - DB not configured by our team, does this still need to be accomplished
+- [x] T158: Verify integrity of client-supplied read-only data from rich clients (7)
+- [x] T219: Avoid transmitting confidential data through URL parameters (6)
+- [x] T375: Release resources when no longer needed (6)
+- [ ] T572: Check for symlinks before opening files (6)
+  - No file access from app. Any instances where database queries fall into this category?
+- [x] T31: Validate all forms of input (5)
+- [ ] T34: Refuse overly-long, malformed, and non-printable characters unless required (5)
+  - User input not sent directly to the backend, it is encapsulated in an object and validated, does this still apply?
+- [ ] T159: Follow best practices for secure error and exception handling (5)
+  - Need to standardize exception handling, identified in backlog
+- [ ] T330: Monitor and manage Node.js workload (5)
+  - How do we set limits on request size
+- [x] T64: Set no-cache for confidential web pages (4)
+
+### Testing
+- [x] T336: Verify that no unsanitized user input is passed to NoSQL operators (9)
+- [ ] T128: Test for access control bypass through user-controlled keys (8)
+  - does user information need further encryption. User objects can be seen by inspecting react components on some pages (such as in the admin panel)
+- [ ] T445: Verify that only approved cryptographic algorithms and key lengths are used (8)
+- [ ] T446: Verify that only standard libraries are used for cryptography (8)
+- [ ] T105: Verify that your application does not have unnecessary debug capability or leftover test/debug code (7)
+- [ ] T113: Test that site is not vulnerable to HTTP verb tampering (6)
+  - Any other ways to prevent against this? Route handling in backend is relatively strict
+- [ ] T129: Test for reliance on file name or extension of externally-supplied file (6)
+  - Do we have any externally supplied files?
+- [ ] T107: Test that application forbids uploading or transferring malware (5)
+  - How can we prevent this if file uploading is supported in the future?
+- [ ] T127: Test for null byte injection (5)
+  - Is this a consideration for this app given how user input is handled
+- [ ] T315: Verify that potential security-critical events are logged (5)
+  - is there a standard way to do this?
+- [ ] T329: Verify that JavaScript is used in Strict Mode (5)
+- [ ] T403: Verify that errors and exceptions are securely handled (5)
+  - RE: standardize exception handling
+- [ ] T519: Test that input validation is done on all forms of input (5)
+  - Does validation need to happen at the input field or can it happen as it arrives at the backend?
+- [ ] T112: Test that site does not cache confidential pages (4)
+  - Is there anywhere we need this to happen currently?
