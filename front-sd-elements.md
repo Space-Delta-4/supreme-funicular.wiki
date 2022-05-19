@@ -1,0 +1,111 @@
+### Requirements
+- [x] T327: Review security of Node.js modules before installation (10)
+- [ ] T21: Ensure all data in transit is encrypted using a secure TLS channel (8)
+  - Does this need to be handled within our server or is it already handled in provided DB configuration
+- [ ] T50: Use indirect object reference maps if accessing files (8)
+  - User IDs are passed as url parameters without their associated key. Does this need to be changed to satisfy the requirements
+- [ ] T49: Disable and remove debug capabilities and code/data, and prepare application for release (7)
+- [ ] T54: Validate file contents (6)
+- [ ] T62: Protect passwords in property and configuration files (6)
+- [x] T65: Restrict accepted HTTP verbs (6)
+- [ ] T1148: Validate JSON files (6)
+- [x] T53: Prevent the upload of malicious files and malware (5)
+- [ ] T258: Secure web (cross domain) messaging in HTML5 (5)
+- [x] T325: Use JavaScript Strict Mode (5)
+- [ ] T837: Adhere to HTTP DNT header (5)
+  - Do we need to implement this? (user consent for tracking)
+- [ ] T44: Specify standard encoding format for all HTML content (4)
+- [ ] T435: Prevent web browsers from MIME sniffing (4)
+  - Only how-to provided is for NGINX, how to we do this for React/express setup
+
+### Architecture & Design
+- [x] T32: Always perform input validation on a server (7)
+
+### Development
+- [ ] T42: Avoid relying on untrusted data for server-side selection (10)
+  - Are we using server side includes anywhere?
+- [ ] T36: Escape untrusted data in HTML, HTML attributes, CSS, and JavaScript (8)
+  - How and where would we implement this?
+- [ ] T37: Avoid DOM-based Cross-Site Scripting (XSS) (8)
+- [ ] T1144: Prevent Server-Side Template Injection (SSTI) (8)
+  - One of many cross-site scripting considerations, do we need to do any further input validation to cover this or the others?
+  - re: are we using server side includes?
+- [x] T66: Prevent web pages from being loaded inside iFrame (7)
+- [ ] T158: Verify integrity of client-supplied read-only data from rich clients (7)
+  - Does this apply anywhere in this app?
+- [ ] T166: Protect against JSON hijacking (7)
+  - Some routes directly return a JSON object in the browser, is this item meant to prevent that? What is the best way to accomplish this.
+- [x] T219: Avoid transmitting confidential data through URL parameters (6)
+- [x] T375: Release resources when no longer needed (6)
+- [ ] T420: Prevent Client-Side Template Injection (CSTI) (6)
+- [ ] T560: Sanitize any HTML input passed to dangerouslySetInnerHTML attribute (6)
+  - XSS
+- [ ] T572: Check for symlinks before opening files (6)
+- [x] T11: Disallow external redirects to unverified destinations (5)
+- [x] T31: Validate all forms of input (5)
+- [ ] T33: Verify integrity of client-supplied read-only data (5)
+- [ ] T34: Refuse overly-long, malformed, and non-printable characters unless required (5)
+  - input always passed as JSON, are there any other considerations for this?
+- [ ] T67: Protect page navigation flow (5)
+  - Do we have any pages that have a strict navigation order?
+- [ ] T159: Follow best practices for secure error and exception handling (5)
+- [ ] T162: Validate pathname before retrieving local resources (5)
+- [ ] T205: Avoid inter-process race conditions (5)
+- [ ] T330: Monitor and manage Node.js workload (5)
+  - Is there a standardized way to do this?
+- [ ] T331: Enforce policies through content security policy (CSP) headers (5)
+  -XSS
+- [ ] T1038: Make homoglyphs distinguishable when showing them to users (5)
+  - How do we do this? Is it necessary for our application?
+- [x] T39: Refuse carriage returns and line feeds when adding data to HTTP response headers (4)
+- [x] T64: Set no-cache for confidential web pages (4)
+- [ ] T512: Restrict access to opener in the opened window (4)
+  - Provided instructions only cover raw HTML, does anything need to be done in React implementation?
+- [ ] T599: Do not rely on mutable HTTP headers such as 'host' and 'referer' (4)
+  - Is this happening anywhere in our code?
+
+### Deployment
+- [x] T856: Keep your web server separate from other services (5)
+- [ ] T858: Use the vendor supplied version of binaries (4)
+  - Is this referring to installed node_modules?
+
+### Testing
+- [ ] T122: Test for remote file include (10)
+  - Another server side include task
+- [ ] T89: Test that site is not vulnerable to XSS (8)
+  - XSS
+- [ ] T106: Test that site is not vulnerable to direct object access attacks (8)
+  - No key value pairs passed in url, are there any other considerations?
+- [ ] T128: Test for access control bypass through user-controlled keys (8)
+  - Session ID is not sequentially generated, is there anything else to consider?
+- [ ] T169: Test that the site is not vulnerable to DOM-based XSS (8)
+  - XSS
+- [ ] T1145: Verify if web page template is vulnerable to SSTI (8)
+  - Server side includes
+- [ ] T98: Test for input validation on a server (7)
+  - What is a good test for this?
+- [ ] T105: Verify that your application does not have unnecessary debug capability or leftover test/debug code (7)
+- [ ] T167: Test that the application is not vulnerable to JSON Hijacking (7)
+- [x] T113: Test that site is not vulnerable to HTTP verb tampering (6)
+- [ ] T129: Test for reliance on file name or extension of externally-supplied file (6)
+- [ ] T421: Verify if web page template is vulnerable to client side template injection (CSTI) (6)
+  - XSS
+- [ ] T99: Test that clients cannot manipulate read-only data (5)
+- [ ] T107: Test that application forbids uploading or transferring malware (5)
+- [ ] T125: Test for open redirect (5)
+- [ ] T127: Test for null byte injection (5)
+  - Do we need to test for this in routes that pass an ID as a URL parameter?
+- [ ] T297: Verify that target pathname is validated before retrieving local resources (5)
+- [ ] T315: Verify that potential security-critical events are logged (5)
+  - Is there a standard way to log these events
+- [ ] T319: Verify that web messaging is securely used (5)
+  - XSS
+- [x] T329: Verify that JavaScript is used in Strict Mode (5)
+- [ ] T332: Test that content security policy (CSP) headers are added (5)
+  - XSS
+- [ ] T403: Verify that errors and exceptions are securely handled (5)
+  - TODO: standardize exception handling
+- [ ] T519: Test that input validation is done on all forms of input (5)
+- [ ] T112: Test that site does not cache confidential pages (4)
+  - Is there anywhere we need to explicitly prevent caching?
+- [ ] T132: Test for standard encoding format for all HTML content (4)
