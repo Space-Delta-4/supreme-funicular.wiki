@@ -8,10 +8,11 @@ Author: Andrew Pham and Ray Kell
 3. Modules Overview
 4. Stack and Component Diagram
 5. Entity Relationship Diagram
-6. Data Diagram
-7. Module Descriptions
-8. Testing
-9. Styling
+6. Flow Diagram
+7. System Architecture Diatram
+8. Module Descriptions
+9. Testing
+10. Styling
 Appendix: Mission Logging
 Appendix: Comm Center
 Appendix: Admin Panel
@@ -38,13 +39,17 @@ DARTS is currently applying for its certificate to field and working to complete
 
 ## 5. Entity Relationship Diagram
 
-TODO
+![](https://github.com/Space-Delta-4/supreme-funicular/blob/main/entity_diagram.drawio.png?raw=true)
 
-## 6. Data Diagram
+## 6. Flow Diagram
 
-TODO
+![](https://raw.githubusercontent.com/Space-Delta-4/supreme-funicular/main/DartsFlowDiagram.png)
 
-## 7. Module Descriptions
+## 7. System Architecture Diagram
+
+![](https://github.com/Space-Delta-4/supreme-funicular/blob/main/DARTS_system_architecture.drawio.png?raw=true)
+
+## 8. Module Descriptions
    DARTS
       Navigation
       Account Management
@@ -66,11 +71,11 @@ Mission Logging: This app allows for the creation, editing, and review of missio
 
 Keep Track Space: This application is an orbital analysis and astrodynamics software maintained by fellow Supra Coder, Theodore Kruczek. It is a completely encapsulated app with no external dependence.
 
-## 8. Testing
+## 9. Testing
 End to End: Cypress
 Unit: Jest and React Testing Library, 80% code coverage required
 
-## 9. Styling
+## 10. Styling
 Component Library: Material UI
 Color Palette: Astro Space UXDS
 
