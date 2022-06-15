@@ -31,9 +31,11 @@ Discord: https://discord.gg/fAKtxj6P
 
 Repository: https://code.il4.dso.mil/spacecamp/delta4/darts
 
+If you don't have access to the il2 confluence linked above, have a 4cdt member add you via an Application Access Update Jira ticket.
+
 ## 2. Setting Up a Development Environment
 
-GitLab can be accessed from 1l4 on  appgate. If you do not have access to that tile in appgate, have someone from 4CDT fill out the Application Access Update jira ticket, tell them your P1 SSO Account username and email. Once you have access to GitLab, have someone from 4CDT add you to the DARTs project as a dev.
+GitLab can be accessed from 1l4 on  Appgate. If you do not have access to that tile in Appgate, have someone from 4CDT fill out the Application Access Update jira ticket, tell them your P1 SSO Account username and email. Once you have access to GitLab, have someone from 4CDT add you to the DARTs project as a dev.
 
 help@dsop.io
 
