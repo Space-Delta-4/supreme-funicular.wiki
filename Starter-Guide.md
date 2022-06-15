@@ -1,14 +1,6 @@
 # DARTS
 
-DARTS is an effort from Delta 4 Combat Developments to field multiple applications related to data collection and management. DARTS is essentially a collection of other smaller apps. DARTS the overarching application has very few pieces of interest: the homepage, navigation panels, admin panels, comm center, and user profile. Currently there are two functional applications within DARTS, Mission Logging and KeepTrack. KeepTrack is exclusively developed by TK so really only mission logging is of concern to those reading this.
-
-## Points of Contact
-Space Delta 4 Combat Developments
-* Scott Hubert, Director
-* Andrew Pham
-* Ray Kell
-
-Discord: https://discord.gg/fAKtxj6P
+DARTS is an effort from Delta 4 Combat Developments to field multiple applications related to data collection and management.
 
 ## Tech Stack at a Glance: MERN
 
