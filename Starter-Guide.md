@@ -23,7 +23,7 @@ DARTS is an effort from Delta 4 Combat Developments to field multiple applicatio
 
 Repository: https://code.il4.dso.mil/spacecamp/delta4/darts
 
-If you don't have access to the il2 confluence linked above, have a 4cdt member add you via an Application Access Update Jira ticket.
+If you don't have access to the il2 confluence linked above, have a 4CDT member add you via an Application Access Update Jira ticket.
 
 ## 2. Setting Up a Development Environment
 
