@@ -27,7 +27,7 @@ If you don't have access to the il2 confluence linked above, have a 4CDT member 
 
 ## 2. Setting Up a Development Environment
 
-GitLab can be accessed from 1l4 on  Appgate. If you do not have access to that tile in Appgate, have someone from 4CDT fill out the Application Access Update jira ticket, tell them your P1 SSO Account username and email. Once you have access to GitLab, have someone from 4CDT add you to the DARTs project as a dev.
+GitLab can be accessed from 1l4 on  Appgate. If you do not have access to that tile in Appgate, have someone from 4CDT fill out the Application Access Update jira ticket, tell them your P1 SSO Account username and email. Once you have access to GitLab, have someone from 4CDT add you to the DARTs project as a dev. You must use a personal access token as your password when cloning (username is username, not your email).
 
 help@dsop.io
 
