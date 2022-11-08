@@ -77,7 +77,7 @@ The primary challenge of pipelining is passing the software composition analysis
 
  - Note that the failing dependency may be a dependency of a dependency, check in the package lock to see if this is the case. If it is the case, you need to update the top level dependency that's failing, not necessarily the dependency sonarqube is flagging.
 
-2. Fortify failures are rare. Requires case by case handling.
+2. Fortify failures are rare but typically false alarms. Look at fortify in app gate to read problem. Leave a comment and contact P1 Pipeline via Jira ticket for pipeline exception if false positive.
 
 3. Sonarqube vulnerabilities typically identifies complexity issues. If a page is too "complex" refactor the functions into another file and import them to the original page.
 
