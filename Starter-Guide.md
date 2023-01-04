@@ -18,7 +18,7 @@ DARTS is an effort from Delta 4 Combat Developments to field multiple applicatio
 
 1. Node.js
 2. Git
-3. Appgate: https://confluence.il2.dso.mil/pages/viewpage.action?spaceKey=P1&title=Platform+One+CNAP+AppGate+SDP+Client
+3. Appgate: https://docs-cnap.dso.mil/docs/getting-started/appgate-install/
 4. Docker
 
 Repository: https://code.il4.dso.mil/spacecamp/delta4/darts
